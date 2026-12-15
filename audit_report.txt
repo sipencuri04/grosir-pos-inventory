@@ -1,0 +1,41 @@
+=== HASIL AUDIT STOK ===
+
+Produk: GARAM M.G 250 G
+SKU: 17b5f80e-5fff-432d-bdc2-8c9473587044
+Harga Modal: 1125
+Stok Awal Asli: 400
+Total Restock: 2200
+Stok Awal Terhitung: 2600
+
+Total Qty Tercatat di Laporan (Tabel Sales): 2320
+Total Qty Tercatat di Laporan (Tabel Orders): 0
+Total Qty Benar-benar Mengurangi Stok: 2320
+Total Retur: 0
+Stok Sistem Saat Ini: 280
+Stok Fisik: 280
+Selisih (Sistem - Fisik): 0
+
+=== TRANSAKSI PENYEBAB SELISIH ===
+
+- Invoice/Order ID: INV-20260714-72GT
+  Tanggal: 2026-07-14T09:46:09.880917+00:00
+  Toko/Pelanggan: MBG LEBAK
+  Qty: 100
+  Status: Completed
+  Apakah stok berkurang: YA
+  Alasan transaksi mencurigakan: Qty exactly 100
+
+- Invoice/Order ID: INV-20260809-DLJD
+  Tanggal: 2026-08-09T12:16:21.246017+00:00
+  Toko/Pelanggan: MBG LEBAK
+  Qty: 100
+  Status: Completed
+  Apakah stok berkurang: YA
+  Alasan transaksi mencurigakan: Qty exactly 100
+
+=== KESIMPULAN ===
+
+Ditemukan transaksi serupa di hari yang berbeda:
+  - ID: def4788b-5449-4fd7-ab2e-090f30678e74, Waktu: 2026-07-14T09:46:09.880917+00:00, Toko: MBG LEBAK
+  - ID: 4637226a-8bb8-45b0-a868-2b056f69f064, Waktu: 2026-08-09T12:16:21.246017+00:00, Toko: MBG LEBAK
+Ini bisa menjadi indikasi double input (misal input di Juli, lalu di Agustus diinput lagi tanpa invoice baru).

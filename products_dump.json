@@ -1,0 +1,32 @@
+[
+  {
+    "id": "17b5f80e-5fff-432d-bdc2-8c9473587044",
+    "name": "GARAM M.G 250 G",
+    "initial_stock": 400,
+    "created_at": "2026-04-26T15:25:26.497121+00:00",
+    "harga_beli": 1125,
+    "harga_jual": 2500,
+    "image_url": "https://gasktzweldkxgwjrydju.supabase.co/storage/v1/object/public/product-images/products/1777527458193-vsluoi.jpg",
+    "show_in_catalog": true,
+    "category": "Umum",
+    "items_per_dus": 20,
+    "items_per_pack": 40,
+    "harga_jual_pack": 60000,
+    "harga_jual_dus": 1120000
+  },
+  {
+    "id": "cd48b476-65d8-44f4-a31c-e569f2bf34ee",
+    "name": "Kertas Thermal (Printer Kasir)",
+    "initial_stock": 100,
+    "created_at": "2026-06-05T03:51:35.349922+00:00",
+    "harga_beli": 900,
+    "harga_jual": 2000,
+    "image_url": "https://gasktzweldkxgwjrydju.supabase.co/storage/v1/object/public/product-images/products/1780631494609-yp9cci.jpg",
+    "show_in_catalog": true,
+    "category": "Umum",
+    "items_per_dus": 10,
+    "items_per_pack": 10,
+    "harga_jual_pack": 20000,
+    "harga_jual_dus": 150000
+  }
+]
